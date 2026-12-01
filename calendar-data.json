@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T21:24:19",
-  "today": "2026-11-29",
-  "eventCount": 11,
+  "generatedAt": "2026-12-01T04:02:03",
+  "today": "2026-12-01",
+  "eventCount": 14,
   "events": [
     {
       "date": "2026-12-02",
@@ -106,6 +106,39 @@
       "company": "NETFLIX INC",
       "session": "tbd",
       "estimateEPS": "0.67",
+      "source": "Alpha Vantage"
+    },
+    {
+      "date": "2027-01-26",
+      "category": "earnings",
+      "importance": "high",
+      "title": "V Earnings",
+      "symbol": "V",
+      "company": "VISA INC - CLASS A",
+      "session": "tbd",
+      "estimateEPS": "3.63",
+      "source": "Alpha Vantage"
+    },
+    {
+      "date": "2027-01-27",
+      "category": "earnings",
+      "importance": "high",
+      "title": "MSFT Earnings",
+      "symbol": "MSFT",
+      "company": "MICROSOFT CORPORATION",
+      "session": "tbd",
+      "estimateEPS": "4.85",
+      "source": "Alpha Vantage"
+    },
+    {
+      "date": "2027-01-28",
+      "category": "earnings",
+      "importance": "high",
+      "title": "AAPL Earnings",
+      "symbol": "AAPL",
+      "company": "APPLE INC",
+      "session": "tbd",
+      "estimateEPS": "2.91",
       "source": "Alpha Vantage"
     }
   ]
