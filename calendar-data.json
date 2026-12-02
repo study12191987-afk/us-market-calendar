@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T04:02:03",
-  "today": "2026-12-01",
+  "generatedAt": "2026-12-02T11:54:47",
+  "today": "2026-12-02",
   "eventCount": 14,
   "events": [
     {
@@ -76,13 +76,13 @@
       "source": "Alpha Vantage"
     },
     {
-      "date": "2027-01-12",
+      "date": "2027-01-14",
       "category": "earnings",
       "importance": "high",
       "title": "JPM Earnings",
       "symbol": "JPM",
       "company": "JPMORGAN CHASE & COMPANY",
-      "session": "tbd",
+      "session": "pre-market",
       "estimateEPS": "5.94",
       "source": "Alpha Vantage"
     },
