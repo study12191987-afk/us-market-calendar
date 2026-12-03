@@ -1,19 +1,8 @@
 {
-  "generatedAt": "2026-12-02T11:54:47",
-  "today": "2026-12-02",
-  "eventCount": 14,
+  "generatedAt": "2026-12-03T15:59:18",
+  "today": "2026-12-03",
+  "eventCount": 13,
   "events": [
-    {
-      "date": "2026-12-02",
-      "category": "earnings",
-      "importance": "high",
-      "title": "CRM Earnings",
-      "symbol": "CRM",
-      "company": "SALESFORCE INCORPORATED",
-      "session": "post-market",
-      "estimateEPS": "2.41",
-      "source": "Alpha Vantage"
-    },
     {
       "date": "2026-12-08",
       "category": "fed",
