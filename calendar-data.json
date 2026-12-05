@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T21:32:39",
-  "today": "2026-12-04",
+  "generatedAt": "2026-12-05T21:23:10",
+  "today": "2026-12-05",
   "eventCount": 15,
   "events": [
     {
@@ -50,7 +50,7 @@
       "symbol": "COST",
       "company": "COSTCO WHOLESALE CORPORATION",
       "session": "post-market",
-      "estimateEPS": "4.89",
+      "estimateEPS": "4.88",
       "source": "Alpha Vantage"
     },
     {
