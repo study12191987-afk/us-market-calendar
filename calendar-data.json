@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T21:24:58",
-  "today": "2026-12-06",
-  "eventCount": 15,
+  "generatedAt": "2026-12-08T03:05:26",
+  "today": "2026-12-08",
+  "eventCount": 16,
   "events": [
     {
       "date": "2026-12-08",
@@ -81,7 +81,7 @@
       "importance": "high",
       "title": "BAC Earnings",
       "symbol": "BAC",
-      "company": "BANK OF AMERICA CORP",
+      "company": "BANK OF AMERICA CORPORATION",
       "session": "pre-market",
       "estimateEPS": "1.13",
       "source": "Alpha Vantage"
@@ -150,6 +150,17 @@
       "company": "APPLE INC",
       "session": "tbd",
       "estimateEPS": "2.91",
+      "source": "Alpha Vantage"
+    },
+    {
+      "date": "2027-01-29",
+      "category": "earnings",
+      "importance": "high",
+      "title": "XOM Earnings",
+      "symbol": "XOM",
+      "company": "EXXON MOBIL CORP",
+      "session": "tbd",
+      "estimateEPS": "4.29",
       "source": "Alpha Vantage"
     }
   ]
