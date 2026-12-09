@@ -1,15 +1,8 @@
 {
-  "generatedAt": "2026-12-08T03:05:26",
-  "today": "2026-12-08",
-  "eventCount": 16,
+  "generatedAt": "2026-12-09T00:12:40",
+  "today": "2026-12-09",
+  "eventCount": 15,
   "events": [
-    {
-      "date": "2026-12-08",
-      "category": "fed",
-      "importance": "high",
-      "title": "FOMC Meeting — Day 1",
-      "source": "Federal Reserve"
-    },
     {
       "date": "2026-12-09",
       "category": "fed",
@@ -50,7 +43,7 @@
       "symbol": "COST",
       "company": "COSTCO WHOLESALE CORPORATION",
       "session": "post-market",
-      "estimateEPS": "4.88",
+      "estimateEPS": "4.9",
       "source": "Alpha Vantage"
     },
     {
