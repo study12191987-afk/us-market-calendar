@@ -1,40 +1,8 @@
 {
-  "generatedAt": "2026-12-09T00:12:40",
-  "today": "2026-12-09",
-  "eventCount": 15,
+  "generatedAt": "2026-12-10T04:22:33",
+  "today": "2026-12-10",
+  "eventCount": 12,
   "events": [
-    {
-      "date": "2026-12-09",
-      "category": "fed",
-      "importance": "critical",
-      "title": "FOMC Rate Decision",
-      "source": "Federal Reserve"
-    },
-    {
-      "date": "2026-12-09",
-      "category": "fed",
-      "importance": "critical",
-      "title": "Fed Chair Press Conference",
-      "source": "Federal Reserve"
-    },
-    {
-      "date": "2026-12-09",
-      "category": "fed",
-      "importance": "critical",
-      "title": "Summary of Economic Projections (SEP)",
-      "source": "Federal Reserve"
-    },
-    {
-      "date": "2026-12-09",
-      "category": "earnings",
-      "importance": "high",
-      "title": "AVGO Earnings",
-      "symbol": "AVGO",
-      "company": "BROADCOM INCORPORATED",
-      "session": "post-market",
-      "estimateEPS": "3.45",
-      "source": "Alpha Vantage"
-    },
     {
       "date": "2026-12-10",
       "category": "earnings",
@@ -65,7 +33,7 @@
       "symbol": "JPM",
       "company": "J P MORGAN CHASE & COMPANY",
       "session": "pre-market",
-      "estimateEPS": "5.94",
+      "estimateEPS": "5.91",
       "source": "Alpha Vantage"
     },
     {
@@ -76,7 +44,7 @@
       "symbol": "BAC",
       "company": "BANK OF AMERICA CORPORATION",
       "session": "pre-market",
-      "estimateEPS": "1.13",
+      "estimateEPS": "1.12",
       "source": "Alpha Vantage"
     },
     {
@@ -154,6 +122,17 @@
       "company": "EXXON MOBIL CORP",
       "session": "tbd",
       "estimateEPS": "4.29",
+      "source": "Alpha Vantage"
+    },
+    {
+      "date": "2027-02-02",
+      "category": "earnings",
+      "importance": "high",
+      "title": "AMD Earnings",
+      "symbol": "AMD",
+      "company": "ADVANCED MICRO DEVICES INC",
+      "session": "tbd",
+      "estimateEPS": "2.59",
       "source": "Alpha Vantage"
     }
   ]
