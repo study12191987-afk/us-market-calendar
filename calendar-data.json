@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T06:42:19",
-  "today": "2026-12-11",
+  "generatedAt": "2026-12-12T06:39:15",
+  "today": "2026-12-12",
   "eventCount": 13,
   "events": [
     {
@@ -42,7 +42,7 @@
       "importance": "high",
       "title": "NFLX Earnings",
       "symbol": "NFLX",
-      "company": "NETFLIX INC",
+      "company": "NETFLIX INCORPORATED",
       "session": "tbd",
       "estimateEPS": "0.67",
       "source": "Alpha Vantage"
@@ -66,7 +66,7 @@
       "symbol": "META",
       "company": "META PLATFORMS INC - CLASS A",
       "session": "tbd",
-      "estimateEPS": "8.14",
+      "estimateEPS": "8.12",
       "source": "Alpha Vantage"
     },
     {
