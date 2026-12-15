@@ -1,19 +1,8 @@
 {
-  "generatedAt": "2026-12-14T04:29:16",
-  "today": "2026-12-14",
-  "eventCount": 13,
+  "generatedAt": "2026-12-15T10:55:11",
+  "today": "2026-12-15",
+  "eventCount": 14,
   "events": [
-    {
-      "date": "2026-12-14",
-      "category": "earnings",
-      "importance": "high",
-      "title": "ORCL Earnings",
-      "symbol": "ORCL",
-      "company": "ORACLE CORPORATION",
-      "session": "post-market",
-      "estimateEPS": "1.56",
-      "source": "Alpha Vantage"
-    },
     {
       "date": "2027-01-14",
       "category": "earnings",
@@ -48,17 +37,6 @@
       "source": "Alpha Vantage"
     },
     {
-      "date": "2027-01-26",
-      "category": "earnings",
-      "importance": "high",
-      "title": "V Earnings",
-      "symbol": "V",
-      "company": "VISA INC - CLASS A",
-      "session": "tbd",
-      "estimateEPS": "3.63",
-      "source": "Alpha Vantage"
-    },
-    {
       "date": "2027-01-27",
       "category": "earnings",
       "importance": "high",
@@ -89,17 +67,6 @@
       "company": "TESLA INC",
       "session": "tbd",
       "estimateEPS": "0.24",
-      "source": "Alpha Vantage"
-    },
-    {
-      "date": "2027-01-28",
-      "category": "earnings",
-      "importance": "high",
-      "title": "AAPL Earnings",
-      "symbol": "AAPL",
-      "company": "APPLE INC",
-      "session": "tbd",
-      "estimateEPS": "2.91",
       "source": "Alpha Vantage"
     },
     {
@@ -143,7 +110,51 @@
       "symbol": "LLY",
       "company": "LILLY(ELI) & COMPANY",
       "session": "tbd",
-      "estimateEPS": "11.09",
+      "estimateEPS": "11.16",
+      "source": "Alpha Vantage"
+    },
+    {
+      "date": "2027-02-04",
+      "category": "earnings",
+      "importance": "high",
+      "title": "AAPL Earnings",
+      "symbol": "AAPL",
+      "company": "APPLE INC",
+      "session": "tbd",
+      "estimateEPS": "2.94",
+      "source": "Alpha Vantage"
+    },
+    {
+      "date": "2027-02-04",
+      "category": "earnings",
+      "importance": "high",
+      "title": "AMZN Earnings",
+      "symbol": "AMZN",
+      "company": "AMAZON.COM INC",
+      "session": "tbd",
+      "estimateEPS": "2.47",
+      "source": "Alpha Vantage"
+    },
+    {
+      "date": "2027-02-04",
+      "category": "earnings",
+      "importance": "high",
+      "title": "MA Earnings",
+      "symbol": "MA",
+      "company": "MASTERCARD INCORPORATED - CLASS A",
+      "session": "tbd",
+      "estimateEPS": "5.09",
+      "source": "Alpha Vantage"
+    },
+    {
+      "date": "2027-02-04",
+      "category": "earnings",
+      "importance": "high",
+      "title": "V Earnings",
+      "symbol": "V",
+      "company": "VISA INC - CLASS A",
+      "session": "tbd",
+      "estimateEPS": "3.63",
       "source": "Alpha Vantage"
     }
   ]
