@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:42:58",
+  "generatedAt": "2026-12-16T21:51:48",
   "today": "2026-12-16",
   "eventCount": 14,
   "events": [
@@ -26,13 +26,13 @@
       "source": "Alpha Vantage"
     },
     {
-      "date": "2027-01-19",
+      "date": "2027-01-21",
       "category": "earnings",
       "importance": "high",
       "title": "NFLX Earnings",
       "symbol": "NFLX",
       "company": "NETFLIX INCORPORATED",
-      "session": "tbd",
+      "session": "post-market",
       "estimateEPS": "0.67",
       "source": "Alpha Vantage"
     },
@@ -77,7 +77,7 @@
       "symbol": "XOM",
       "company": "EXXON MOBIL CORP",
       "session": "tbd",
-      "estimateEPS": "4.29",
+      "estimateEPS": "4.19",
       "source": "Alpha Vantage"
     },
     {
@@ -110,7 +110,7 @@
       "symbol": "LLY",
       "company": "LILLY(ELI) & COMPANY",
       "session": "tbd",
-      "estimateEPS": "11.16",
+      "estimateEPS": "11.17",
       "source": "Alpha Vantage"
     },
     {
