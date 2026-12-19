@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T18:14:59",
-  "today": "2026-12-18",
+  "generatedAt": "2026-12-19T17:45:07",
+  "today": "2026-12-19",
   "eventCount": 14,
   "events": [
     {
@@ -42,7 +42,7 @@
       "importance": "high",
       "title": "META Earnings",
       "symbol": "META",
-      "company": "META PLATFORMS INC - CLASS A",
+      "company": "META PLATFORMS INCORPORATED",
       "session": "tbd",
       "estimateEPS": "8.12",
       "source": "Alpha Vantage"
@@ -64,7 +64,7 @@
       "importance": "high",
       "title": "TSLA Earnings",
       "symbol": "TSLA",
-      "company": "TESLA INC",
+      "company": "TESLA INCORPORATED",
       "session": "tbd",
       "estimateEPS": "0.24",
       "source": "Alpha Vantage"
