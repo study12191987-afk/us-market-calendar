@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T17:52:35",
-  "today": "2026-12-20",
+  "generatedAt": "2026-12-21T21:46:14",
+  "today": "2026-12-21",
   "eventCount": 14,
   "events": [
     {
@@ -75,7 +75,7 @@
       "importance": "high",
       "title": "XOM Earnings",
       "symbol": "XOM",
-      "company": "EXXON MOBIL CORP",
+      "company": "EXXONMOBIL HOLDINGS CORPORATION",
       "session": "tbd",
       "estimateEPS": "4.19",
       "source": "Alpha Vantage"
