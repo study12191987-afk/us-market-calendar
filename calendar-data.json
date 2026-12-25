@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T19:36:53",
-  "today": "2026-12-24",
+  "generatedAt": "2026-12-25T19:23:59",
+  "today": "2026-12-25",
   "eventCount": 14,
   "events": [
     {
@@ -86,7 +86,7 @@
       "importance": "high",
       "title": "AMD Earnings",
       "symbol": "AMD",
-      "company": "ADVANCED MICRO DEVICES INC",
+      "company": "ADVANCED MICRO DEVICES INCORPORATED",
       "session": "tbd",
       "estimateEPS": "2.59",
       "source": "Alpha Vantage"
