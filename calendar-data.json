@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T19:23:59",
-  "today": "2026-12-25",
-  "eventCount": 14,
+  "generatedAt": "2026-12-26T18:14:46",
+  "today": "2026-12-26",
+  "eventCount": 15,
   "events": [
     {
       "date": "2027-01-14",
@@ -97,7 +97,7 @@
       "importance": "high",
       "title": "GOOGL Earnings",
       "symbol": "GOOGL",
-      "company": "ALPHABET INC - CLASS A",
+      "company": "ALPHABET INCORPORATED",
       "session": "tbd",
       "estimateEPS": "3.11",
       "source": "Alpha Vantage"
@@ -108,7 +108,7 @@
       "importance": "high",
       "title": "LLY Earnings",
       "symbol": "LLY",
-      "company": "LILLY(ELI) & COMPANY",
+      "company": "ELI LILLY AND COMPANY",
       "session": "tbd",
       "estimateEPS": "11.17",
       "source": "Alpha Vantage"
@@ -155,6 +155,17 @@
       "company": "VISA INC - CLASS A",
       "session": "tbd",
       "estimateEPS": "3.63",
+      "source": "Alpha Vantage"
+    },
+    {
+      "date": "2027-02-18",
+      "category": "earnings",
+      "importance": "high",
+      "title": "WMT Earnings",
+      "symbol": "WMT",
+      "company": "WALMART INC",
+      "session": "tbd",
+      "estimateEPS": "0.77",
       "source": "Alpha Vantage"
     }
   ]
