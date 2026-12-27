@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T18:14:46",
-  "today": "2026-12-26",
+  "generatedAt": "2026-12-27T18:32:15",
+  "today": "2026-12-27",
   "eventCount": 15,
   "events": [
     {
@@ -119,7 +119,7 @@
       "importance": "high",
       "title": "AAPL Earnings",
       "symbol": "AAPL",
-      "company": "APPLE INC",
+      "company": "APPLE INCORPORATED",
       "session": "tbd",
       "estimateEPS": "2.94",
       "source": "Alpha Vantage"
@@ -130,7 +130,7 @@
       "importance": "high",
       "title": "AMZN Earnings",
       "symbol": "AMZN",
-      "company": "AMAZON.COM INC",
+      "company": "AMAZON.COM INCORPORATED",
       "session": "tbd",
       "estimateEPS": "2.47",
       "source": "Alpha Vantage"
@@ -141,7 +141,7 @@
       "importance": "high",
       "title": "MA Earnings",
       "symbol": "MA",
-      "company": "MASTERCARD INCORPORATED - CLASS A",
+      "company": "MASTERCARD INCORPORATED",
       "session": "tbd",
       "estimateEPS": "5.09",
       "source": "Alpha Vantage"
@@ -152,7 +152,7 @@
       "importance": "high",
       "title": "V Earnings",
       "symbol": "V",
-      "company": "VISA INC - CLASS A",
+      "company": "VISA INCORPORATED",
       "session": "tbd",
       "estimateEPS": "3.63",
       "source": "Alpha Vantage"
