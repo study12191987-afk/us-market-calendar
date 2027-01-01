@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T20:37:50",
-  "today": "2026-12-31",
-  "eventCount": 15,
+  "generatedAt": "2027-01-01T20:57:14",
+  "today": "2027-01-01",
+  "eventCount": 45,
   "events": [
     {
       "date": "2027-01-14",
@@ -35,6 +35,27 @@
       "session": "post-market",
       "estimateEPS": "0.67",
       "source": "Alpha Vantage"
+    },
+    {
+      "date": "2027-01-26",
+      "category": "fed",
+      "importance": "high",
+      "title": "FOMC Meeting — Day 1",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-01-27",
+      "category": "fed",
+      "importance": "critical",
+      "title": "FOMC Rate Decision",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-01-27",
+      "category": "fed",
+      "importance": "critical",
+      "title": "Fed Chair Press Conference",
+      "source": "Federal Reserve"
     },
     {
       "date": "2027-01-27",
@@ -167,6 +188,203 @@
       "session": "tbd",
       "estimateEPS": "0.77",
       "source": "Alpha Vantage"
+    },
+    {
+      "date": "2027-02-24",
+      "category": "earnings",
+      "importance": "high",
+      "title": "CRM Earnings",
+      "symbol": "CRM",
+      "company": "SALESFORCE INC",
+      "session": "tbd",
+      "estimateEPS": "2.07",
+      "source": "Alpha Vantage"
+    },
+    {
+      "date": "2027-02-24",
+      "category": "earnings",
+      "importance": "high",
+      "title": "NVDA Earnings",
+      "symbol": "NVDA",
+      "company": "NVIDIA CORP",
+      "session": "tbd",
+      "estimateEPS": "2.87",
+      "source": "Alpha Vantage"
+    },
+    {
+      "date": "2027-03-16",
+      "category": "fed",
+      "importance": "high",
+      "title": "FOMC Meeting — Day 1",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-03-17",
+      "category": "fed",
+      "importance": "critical",
+      "title": "FOMC Rate Decision",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-03-17",
+      "category": "fed",
+      "importance": "critical",
+      "title": "Fed Chair Press Conference",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-03-17",
+      "category": "fed",
+      "importance": "critical",
+      "title": "Summary of Economic Projections (SEP)",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-04-27",
+      "category": "fed",
+      "importance": "high",
+      "title": "FOMC Meeting — Day 1",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-04-28",
+      "category": "fed",
+      "importance": "critical",
+      "title": "FOMC Rate Decision",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-04-28",
+      "category": "fed",
+      "importance": "critical",
+      "title": "Fed Chair Press Conference",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-06-08",
+      "category": "fed",
+      "importance": "high",
+      "title": "FOMC Meeting — Day 1",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-06-09",
+      "category": "fed",
+      "importance": "critical",
+      "title": "FOMC Rate Decision",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-06-09",
+      "category": "fed",
+      "importance": "critical",
+      "title": "Fed Chair Press Conference",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-06-09",
+      "category": "fed",
+      "importance": "critical",
+      "title": "Summary of Economic Projections (SEP)",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-07-27",
+      "category": "fed",
+      "importance": "high",
+      "title": "FOMC Meeting — Day 1",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-07-28",
+      "category": "fed",
+      "importance": "critical",
+      "title": "FOMC Rate Decision",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-07-28",
+      "category": "fed",
+      "importance": "critical",
+      "title": "Fed Chair Press Conference",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-09-14",
+      "category": "fed",
+      "importance": "high",
+      "title": "FOMC Meeting — Day 1",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-09-15",
+      "category": "fed",
+      "importance": "critical",
+      "title": "FOMC Rate Decision",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-09-15",
+      "category": "fed",
+      "importance": "critical",
+      "title": "Fed Chair Press Conference",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-09-15",
+      "category": "fed",
+      "importance": "critical",
+      "title": "Summary of Economic Projections (SEP)",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-10-26",
+      "category": "fed",
+      "importance": "high",
+      "title": "FOMC Meeting — Day 1",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-10-27",
+      "category": "fed",
+      "importance": "critical",
+      "title": "FOMC Rate Decision",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-10-27",
+      "category": "fed",
+      "importance": "critical",
+      "title": "Fed Chair Press Conference",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-11-16",
+      "category": "fed",
+      "importance": "high",
+      "title": "FOMC Meeting — Day 1",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-11-17",
+      "category": "fed",
+      "importance": "critical",
+      "title": "FOMC Rate Decision",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-11-17",
+      "category": "fed",
+      "importance": "critical",
+      "title": "Fed Chair Press Conference",
+      "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-11-17",
+      "category": "fed",
+      "importance": "critical",
+      "title": "Summary of Economic Projections (SEP)",
+      "source": "Federal Reserve"
     }
   ]
 }
